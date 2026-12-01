@@ -1,0 +1,21 @@
+[package]
+name = "entro-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+entro-format.workspace = true
+entro-core.workspace = true
+entro-encoder.workspace = true
+entro-decoder.workspace = true
+serde_json.workspace = true
+clap = { version = "=4.5.53", features = ["derive"] }
+tempfile = "3"
+
+[[bin]]
+name = "entromesh"
+path = "src/main.rs"
+
+[dev-dependencies]
+proptest = "=1.9.0"

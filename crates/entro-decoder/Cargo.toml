@@ -1,0 +1,9 @@
+[package]
+name = "entro-decoder"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+entro-format.workspace = true
+entro-core.workspace = true
